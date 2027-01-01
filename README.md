@@ -56,9 +56,10 @@ you full local control: temperatures, schedules, alarms, vitals, and more.
   traffic (Eight Sleep included) while keeping the LAN, with explicit
   holes for managed AI / email only when enabled. Remote access is
   VPN-only (WireGuard) — never port-forward the Pod.
-- **AI insights & schedule proposals**: on-prem LLM (server-side key only)
-  generates nightly insights and temperature schedule proposals you can
-  review and apply.
+- **AI insights & schedule proposals**: an AI provider you configure —
+  our managed Insights service, your own local LLM, or a bring-your-own
+  API key. Keys stay server-side only. Nightly insights and temperature
+  schedule proposals you review and apply (never auto-applied).
 - **MQTT / Home Assistant**: occupancy, vitals, bed temperatures, and
   health sensors published over MQTT with discovery (credential-gated).
 - **State-fault detection**: pump-no-flow, fan-idle, TEC-no-response,
