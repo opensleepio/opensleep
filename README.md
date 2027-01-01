@@ -9,14 +9,14 @@ Each Pod runs a small Linux computer inside it. OpenSleep installs a server
 on that computer and talks to the hardware directly (Franken socket), giving
 you full local control: temperatures, schedules, alarms, vitals, and more.
 
-## 🛠️ [Installation Instructions](./INSTALLATION.md)
+## [Installation Instructions](./INSTALLATION.md)
 
 ## Compatibility
-- Pod 1 — ❌ Not compatible
-- Pod 2 — ❌ Not compatible
-- Pod 3 — ✅ (with SD card, and no-SD-card FCC `2AYXT61100001` via JTAG/UART)
-- Pod 4 — ✅
-- Pod 5 — ✅
+- Pod 1 — Not compatible
+- Pod 2 — Not compatible
+- Pod 3 — Supported (with SD card, and no-SD-card FCC `2AYXT61100001` via JTAG/UART)
+- Pod 4 — Supported
+- Pod 5 — Supported
 
 ## Features
 
